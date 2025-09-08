@@ -1,4 +1,6 @@
-## Hi there 👋
+## I'm a student in ATMS 523
+
+I'm working on building my experience in climate data and atmospheric sciences.
 
 <!--
 **craigdm2/craigdm2** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
